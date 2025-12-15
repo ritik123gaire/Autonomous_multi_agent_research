@@ -1,0 +1,32 @@
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+
+# Logs & Databases
+*.log
+*.sqlite
+*.db
+
+# LangGraph / Checkpoints (if using local persistence)
+.langgraph_checkpoints/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+.pdf

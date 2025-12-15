@@ -1,0 +1,11 @@
+langchain-openai
+langchain-google-genai
+langchain-core
+langgraph
+tavily-py
+python-dotenv
+pydantic
+reportlab
+markdown
+beautifulsoup4
+markdown-pdf
